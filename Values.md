@@ -1,1 +1,0 @@
-Our six core values. 
